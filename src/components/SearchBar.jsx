@@ -5,11 +5,12 @@ function SearchBar({ searchQuery, onSearchChange }) {
       <span className="search-icon">⌕</span>
 
       <input
-        type="text"
-        placeholder="Search for a country..."
-        value={searchQuery}
-        onChange={(e) => onSearchChange(e.target.value)}
-      />
+  type="text"
+  placeholder="Search for a country..."
+  aria-label="Search countries"
+  value={searchQuery}
+  onChange={(e) => onSearchChange(e.target.value)}
+/>
     </div>
   );
 }

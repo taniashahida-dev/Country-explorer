@@ -1,12 +1,14 @@
 
+import { Link } from 'react-router-dom';
+
 function Header() {
   return (
     <header className="header">
       <div className="container">
-        <a href="/" className="logo">
+        <Link to="/" className="logo">
           <span className="logo-icon">◈</span>
           <span>Where in the World?</span>
-        </a>
+        </Link>
 
         <span className="header-label">
           Explore Countries
